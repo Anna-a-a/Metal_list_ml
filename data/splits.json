@@ -1,0 +1,2890 @@
+{
+ "seed": 42,
+ "ratios": {
+  "train": 0.7,
+  "val": 0.15,
+  "test": 0.15
+ },
+ "images": [
+  {
+   "safe_name": "img_0001.jpg",
+   "file": "Труба №40329 Плавка №2023-В108382 Лист №191401001.jpg",
+   "sheet_id": "40329-2023-В108382-191401001",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0002.jpg",
+   "file": "Труба №64226 Плавка №2023-Z33495 Лист №8.jpg",
+   "sheet_id": "64226-2023-Z33495-8",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0003.jpg",
+   "file": "Труба №40326 Плавка №2023-В108364 Лист №191901001.jpg",
+   "sheet_id": "40326-2023-В108364-191901001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0004.jpg",
+   "file": "Труба №40305 Плавка №2023-В108429 Лист №191901001.jpg",
+   "sheet_id": "40305-2023-В108429-191901001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0005.jpg",
+   "file": "Труба №40332 Плавка №2023-В208368 Лист №190302000.jpg",
+   "sheet_id": "40332-2023-В208368-190302000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0006.jpg",
+   "file": "Труба №40308 Плавка №2023-В108429 Лист №190801001.jpg",
+   "sheet_id": "40308-2023-В108429-190801001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0007.jpg",
+   "file": "Труба №64225 Плавка №2023-Z33494 Лист №13.jpg",
+   "sheet_id": "64225-2023-Z33494-13",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0008.jpg",
+   "file": "Труба №64202 Плавка №2023-В211426 Лист №192402000.jpg",
+   "sheet_id": "64202-2023-В211426-192402000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0009.jpg",
+   "file": "Труба №64209 Плавка №2023-В211426 Лист №191201002.jpg",
+   "sheet_id": "64209-2023-В211426-191201002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0010.jpg",
+   "file": "Труба №40330 Плавка №2023-В107499 Лист №192702000.jpg",
+   "sheet_id": "40330-2023-В107499-192702000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0011.jpg",
+   "file": "Труба №64211 Плавка №2023-В111431 Лист №190301002.jpg",
+   "sheet_id": "64211-2023-В111431-190301002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0012.jpg",
+   "file": "Труба №64227 Плавка №2023-Z33515 Лист №10.jpg",
+   "sheet_id": "64227-2023-Z33515-10",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0013.jpg",
+   "file": "Труба №40313 Плавка №2023-В108364 Лист №192202000.jpg",
+   "sheet_id": "40313-2023-В108364-192202000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0014.jpg",
+   "file": "Труба №64199 Плавка №2023-В211426 Лист №191202000.jpg",
+   "sheet_id": "64199-2023-В211426-191202000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0015.jpg",
+   "file": "Труба №19050 Плавка №2023-В203524 Лист №191302001.jpg",
+   "sheet_id": "19050-2023-В203524-191302001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0016.jpg",
+   "file": "Труба №64220 Плавка №2023-Z33515 Лист №8.jpg",
+   "sheet_id": "64220-2023-Z33515-8",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 3
+  },
+  {
+   "safe_name": "img_0017.jpg",
+   "file": "Труба №64214 Плавка №2023-В111431 Лист №190601000.jpg",
+   "sheet_id": "64214-2023-В111431-190601000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0018.jpg",
+   "file": "Труба №40328 Плавка №2023-В108364 Лист №190801002.jpg",
+   "sheet_id": "40328-2023-В108364-190801002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0019.jpg",
+   "file": "Труба №19052 Плавка №2023-В203518 Лист №191802002.jpg",
+   "sheet_id": "19052-2023-В203518-191802002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0020.jpg",
+   "file": "Труба №64219 Плавка №2023-Z33480 Лист №11.jpg",
+   "sheet_id": "64219-2023-Z33480-11",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0021.jpg",
+   "file": "Труба №19053 Плавка №2023-В203518 Лист №192502002.jpg",
+   "sheet_id": "19053-2023-В203518-192502002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0022.jpg",
+   "file": "Труба №40322 Плавка №2023-В108364 Лист №191902000.jpg",
+   "sheet_id": "40322-2023-В108364-191902000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0023.jpg",
+   "file": "Труба №40315 Плавка №2023-В108364 Лист №192201002.jpg",
+   "sheet_id": "40315-2023-В108364-192201002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0024.jpg",
+   "file": "Труба №64206 Плавка №2023-В111431 Лист №190101001.jpg",
+   "sheet_id": "64206-2023-В111431-190101001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0025.jpg",
+   "file": "Труба №64210 Плавка №2023-В111431 Лист №190402000.jpg",
+   "sheet_id": "64210-2023-В111431-190402000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0026.jpg",
+   "file": "Труба №64216 Плавка №2023-В111431 Лист №190502000.jpg",
+   "sheet_id": "64216-2023-В111431-190502000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0027.jpg",
+   "file": "Труба №64228 Плавка №2023-Z33494 Лист №14.jpg",
+   "sheet_id": "64228-2023-Z33494-14",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0028.jpg",
+   "file": "Труба №64200 Плавка №2023-В211426 Лист №192001002.jpg",
+   "sheet_id": "64200-2023-В211426-192001002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0029.jpg",
+   "file": "Труба №40333 Плавка №2023-В108382 Лист №190801002.jpg",
+   "sheet_id": "40333-2023-В108382-190801002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0030.jpg",
+   "file": "Труба №64203 Плавка №2023-В111431 Лист №190101002.jpg",
+   "sheet_id": "64203-2023-В111431-190101002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0031.jpg",
+   "file": "Труба №64218 Плавка №2023-Z33480 Лист №7.jpg",
+   "sheet_id": "64218-2023-Z33480-7",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0032.jpg",
+   "file": "Труба №19048 Плавка №2023-В203524 Лист №190402002.jpg",
+   "sheet_id": "19048-2023-В203524-190402002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0033.jpg",
+   "file": "Труба №19056 Плавка №2023-В203518 Лист №191902001.jpg",
+   "sheet_id": "19056-2023-В203518-191902001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0034.jpg",
+   "file": "Труба №40310 Плавка №2023-В108429 Лист №192801000.jpg",
+   "sheet_id": "40310-2023-В108429-192801000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0035.jpg",
+   "file": "Труба №19058 Плавка №2023-В203518 Лист №191801000.jpg",
+   "sheet_id": "19058-2023-В203518-191801000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0036.jpg",
+   "file": "Труба №64224 Плавка №2023-Z33494 Лист №16.jpg",
+   "sheet_id": "64224-2023-Z33494-16",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 3
+  },
+  {
+   "safe_name": "img_0037.jpg",
+   "file": "Труба №64212 Плавка №2023-В111431 Лист №190401002.jpg",
+   "sheet_id": "64212-2023-В111431-190401002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0038.jpg",
+   "file": "Труба №40307 Плавка №2023-В108429 Лист №191902000.jpg",
+   "sheet_id": "40307-2023-В108429-191902000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0039.jpg",
+   "file": "Труба №64205 Плавка №2023-В211426 Лист №191201001.jpg",
+   "sheet_id": "64205-2023-В211426-191201001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0040.jpg",
+   "file": "Труба №19057 Плавка №2023-В203518 Лист №191902002.jpg",
+   "sheet_id": "19057-2023-В203518-191902002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0041.jpg",
+   "file": "Труба №64201 Плавка №2023-В211426 Лист №191301001.jpg",
+   "sheet_id": "64201-2023-В211426-191301001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0042.jpg",
+   "file": "Труба №40304 Плавка №2023-В108429 Лист №192502000.jpg",
+   "sheet_id": "40304-2023-В108429-192502000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0043.jpg",
+   "file": "Труба №64222 Плавка №2023-Z33515 Лист №11.jpg",
+   "sheet_id": "64222-2023-Z33515-11",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0044.jpg",
+   "file": "Труба №40306 Плавка №2023-В108429 Лист №190802000.jpg",
+   "sheet_id": "40306-2023-В108429-190802000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0045.jpg",
+   "file": "Труба №40311 Плавка №2023-В108429 Лист №191201001.jpg",
+   "sheet_id": "40311-2023-В108429-191201001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0046.jpg",
+   "file": "Труба №40317 Плавка №2023-В108364 Лист №192101001.jpg",
+   "sheet_id": "40317-2023-В108364-192101001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0047.jpg",
+   "file": "Труба №40324 Плавка №2023-В108364 Лист №192901002.jpg",
+   "sheet_id": "40324-2023-В108364-192901002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0048.jpg",
+   "file": "Труба №40321 Плавка №2023-В108364 Лист №192902000.jpg",
+   "sheet_id": "40321-2023-В108364-192902000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0049.jpg",
+   "file": "Труба №40325 Плавка №2023-В108364 Лист №192901001.jpg",
+   "sheet_id": "40325-2023-В108364-192901001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0050.jpg",
+   "file": "Труба №64207 Плавка №2023-В111431 Лист №190302000.jpg",
+   "sheet_id": "64207-2023-В111431-190302000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0051.jpg",
+   "file": "Труба №19055 Плавка №2023-В203518 Лист №191901000.jpg",
+   "sheet_id": "19055-2023-В203518-191901000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0052.jpg",
+   "file": "Труба №64208 Плавка №2023-В111431 Лист №190102000.jpg",
+   "sheet_id": "64208-2023-В111431-190102000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0053.jpg",
+   "file": "Труба №19046 Плавка №2023-В203524 Лист №190401000.jpg",
+   "sheet_id": "19046-2023-В203524-190401000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0054.jpg",
+   "file": "Труба №40320 Плавка №2023-В108364 Лист №192501001.jpg",
+   "sheet_id": "40320-2023-В108364-192501001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0055.jpg",
+   "file": "Труба №40319 Плавка №2023-В108364 Лист №192501002.jpg",
+   "sheet_id": "40319-2023-В108364-192501002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0056.jpg",
+   "file": "Труба №64215 Плавка №2023-В111431 Лист №190501002.jpg",
+   "sheet_id": "64215-2023-В111431-190501002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0057.jpg",
+   "file": "Труба №40327 Плавка №2023-В108364 Лист №190802000.jpg",
+   "sheet_id": "40327-2023-В108364-190802000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0058.jpg",
+   "file": "Труба №40303 Плавка №2023-В108429 Лист №190301001.jpg",
+   "sheet_id": "40303-2023-В108429-190301001",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0059.jpg",
+   "file": "Труба №64223 Плавка №2023-Z33515 Лист №7.jpg",
+   "sheet_id": "64223-2023-Z33515-7",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 3
+  },
+  {
+   "safe_name": "img_0060.jpg",
+   "file": "Труба №40314 Плавка №2023-В108364 Лист №192101002.jpg",
+   "sheet_id": "40314-2023-В108364-192101002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0061.jpg",
+   "file": "Труба №64213 Плавка №2023-В111431 Лист №190401001.jpg",
+   "sheet_id": "64213-2023-В111431-190401001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0062.jpg",
+   "file": "Труба №19054 Плавка №2023-В203524 Лист №191302002.jpg",
+   "sheet_id": "19054-2023-В203524-191302002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0063.jpg",
+   "file": "Труба №19059 Плавка №2023-В203518 Лист №190402002.jpg",
+   "sheet_id": "19059-2023-В203518-190402002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0064.jpg",
+   "file": "Труба №19051 Плавка №2023-В203524 Лист №192302002.jpg",
+   "sheet_id": "19051-2023-В203524-192302002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0065.jpg",
+   "file": "Труба №64217 Плавка №2023-В111431 Лист №190501001.jpg",
+   "sheet_id": "64217-2023-В111431-190501001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0066.jpg",
+   "file": "Труба №40334 Плавка №2023-В108382 Лист №191401002.jpg",
+   "sheet_id": "40334-2023-В108382-191401002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0067.jpg",
+   "file": "Труба №40331 Плавка №2023-В205698 Лист №191502000.jpg",
+   "sheet_id": "40331-2023-В205698-191502000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0068.jpg",
+   "file": "Труба №64221 Плавка №2023-Z33480 Лист №9.jpg",
+   "sheet_id": "64221-2023-Z33480-9",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0069.jpg",
+   "file": "Труба №40323 Плавка №2023-В108364 Лист №191901002.jpg",
+   "sheet_id": "40323-2023-В108364-191901002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0070.jpg",
+   "file": "Труба №40316 Плавка №2023-В108364 Лист №192201001.jpg",
+   "sheet_id": "40316-2023-В108364-192201001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0071.jpg",
+   "file": "Труба №64204 Плавка №2023-В211426 Лист №192001001.jpg",
+   "sheet_id": "64204-2023-В211426-192001001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0072.jpg",
+   "file": "Труба №40309 Плавка №2023-В108429 Лист №190801002.jpg",
+   "sheet_id": "40309-2023-В108429-190801002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0073.jpg",
+   "file": "Труба №19032 Плавка №2023-В203536 Лист №191201000.jpg",
+   "sheet_id": "19032-2023-В203536-191201000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0074.jpg",
+   "file": "Труба №19026 Плавка №2023-В203524 Лист №192402001.jpg",
+   "sheet_id": "19026-2023-В203524-192402001",
+   "split": "val",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0075.jpg",
+   "file": "Труба №19034 Плавка №2023-В203524 Лист №192002001.jpg",
+   "sheet_id": "19034-2023-В203524-192002001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0076.jpg",
+   "file": "Труба №19036 Плавка №2023-В203536 Лист №191603000.jpg",
+   "sheet_id": "19036-2023-В203536-191603000",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0077.jpg",
+   "file": "Труба №19029 Плавка №2023-В203524 Лист №190102002.jpg",
+   "sheet_id": "19029-2023-В203524-190102002",
+   "split": "val",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0078.jpg",
+   "file": "Труба №19044 Плавка №2023-В203524 Лист №190202002.jpg",
+   "sheet_id": "19044-2023-В203524-190202002",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0079.jpg",
+   "file": "Труба №19030 Плавка №2023-В203524 Лист №192401000.jpg",
+   "sheet_id": "19030-2023-В203524-192401000",
+   "split": "val",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0080.jpg",
+   "file": "Труба №19038 Плавка №2023-В203524 Лист №191101000.jpg",
+   "sheet_id": "19038-2023-В203524-191101000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0081.jpg",
+   "file": "Труба №19028 Плавка №2023-В203536 Лист №190703000.jpg",
+   "sheet_id": "19028-2023-В203536-190703000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0082.jpg",
+   "file": "Труба №19042 Плавка №2023-В203524 Лист №191703000.jpg",
+   "sheet_id": "19042-2023-В203524-191703000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0083.jpg",
+   "file": "Труба №19037 Плавка №2023-В203524 Лист №192602002.jpg",
+   "sheet_id": "19037-2023-В203524-192602002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0084.jpg",
+   "file": "Труба №19031 Плавка №2023-В203524 Лист №192601000.jpg",
+   "sheet_id": "19031-2023-В203524-192601000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0085.jpg",
+   "file": "Труба №19025 Плавка №2023-В203524 Лист №192602001.jpg",
+   "sheet_id": "19025-2023-В203524-192602001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0086.jpg",
+   "file": "Труба №19024 Плавка №2023-В203536 Лист №191601000.jpg",
+   "sheet_id": "19024-2023-В203536-191601000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0087.jpg",
+   "file": "Труба №19043 Плавка №2023-В203524 Лист №190201000.jpg",
+   "sheet_id": "19043-2023-В203524-190201000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0088.jpg",
+   "file": "Труба №19040 Плавка №2023-В203524 Лист №190402001.jpg",
+   "sheet_id": "19040-2023-В203524-190402001",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0089.jpg",
+   "file": "Труба №19039 Плавка №2023-В203524 Лист №192101000.jpg",
+   "sheet_id": "19039-2023-В203524-192101000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0090.jpg",
+   "file": "Труба №19023 Плавка №2023-В203524 Лист №190101000.jpg",
+   "sheet_id": "19023-2023-В203524-190101000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0091.jpg",
+   "file": "Труба №19153 Плавка №2023-В302549 Лист №190402000.jpg",
+   "sheet_id": "19153-2023-В302549-190402000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0092.jpg",
+   "file": "Труба №40372 Плавка №2023-В208368 Лист №190702000.jpg",
+   "sheet_id": "40372-2023-В208368-190702000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0093.jpg",
+   "file": "Труба №40378 Плавка №2023-В208368 Лист №192001002.jpg",
+   "sheet_id": "40378-2023-В208368-192001002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0094.jpg",
+   "file": "Труба №40380 Плавка №2023-В108364 Лист №192302000.jpg",
+   "sheet_id": "40380-2023-В108364-192302000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0095.jpg",
+   "file": "Труба №40394 Плавка №2023-В208578 Лист №191401002.jpg",
+   "sheet_id": "40394-2023-В208578-191401002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0096.jpg",
+   "file": "Труба №40384 Плавка №2023-В108376 Лист №192302000.jpg",
+   "sheet_id": "40384-2023-В108376-192302000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0097.jpg",
+   "file": "Труба №64330 Плавка №2023-Z33478 Лист №18.jpg",
+   "sheet_id": "64330-2023-Z33478-18",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0098.jpg",
+   "file": "Труба №64329 Плавка №2023-Z33478 Лист №16.jpg",
+   "sheet_id": "64329-2023-Z33478-16",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0099.jpg",
+   "file": "Труба №40379 Плавка №2023-В108382 Лист №190402002.jpg",
+   "sheet_id": "40379-2023-В108382-190402002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0100.jpg",
+   "file": "Труба №64308 Плавка №2023-Z33527 Лист №7.jpg",
+   "sheet_id": "64308-2023-Z33527-7",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0101.jpg",
+   "file": "Труба №19186 Плавка №2023-В203524 Лист №192501000.jpg",
+   "sheet_id": "19186-2023-В203524-192501000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0102.jpg",
+   "file": "Труба №40391 Плавка №2023-В108382 Лист №192001002.jpg",
+   "sheet_id": "40391-2023-В108382-192001002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0103.jpg",
+   "file": "Труба №64320 Плавка №2023-Z33527 Лист №8.jpg",
+   "sheet_id": "64320-2023-Z33527-8",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0104.jpg",
+   "file": "Труба №40388 Плавка №2023-В108382 Лист №192002000.jpg",
+   "sheet_id": "40388-2023-В108382-192002000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0105.jpg",
+   "file": "Труба №40390 Плавка №2023-В108355 Лист №191502000.jpg",
+   "sheet_id": "40390-2023-В108355-191502000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0106.jpg",
+   "file": "Труба №64305 Плавка №2023-Z33479 Лист №8.jpg",
+   "sheet_id": "64305-2023-Z33479-8",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 5
+  },
+  {
+   "safe_name": "img_0107.jpg",
+   "file": "Труба №40381 Плавка №2023-В108382 Лист №191801001.jpg",
+   "sheet_id": "40381-2023-В108382-191801001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0108.jpg",
+   "file": "Труба №64288 Плавка №2023-V33100 Лист №3.jpg",
+   "sheet_id": "64288-2023-V33100-3",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0109.jpg",
+   "file": "Труба №19158 Плавка №2023-В302553 Лист №192401001.jpg",
+   "sheet_id": "19158-2023-В302553-192401001",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0110.jpg",
+   "file": "Труба №19176 Плавка №2023-В203524 Лист №192201000.jpg",
+   "sheet_id": "19176-2023-В203524-192201000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0111.jpg",
+   "file": "Труба №64285 Плавка №2023-Z33527 Лист №6.jpg",
+   "sheet_id": "64285-2023-Z33527-6",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0112.jpg",
+   "file": "Труба №40369 Плавка №2023-В208368 Лист №192501001.jpg",
+   "sheet_id": "40369-2023-В208368-192501001",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0113.jpg",
+   "file": "Труба №40366 Плавка №2023-В208368 Лист №192401002.jpg",
+   "sheet_id": "40366-2023-В208368-192401002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0114.jpg",
+   "file": "Труба №40365 Плавка №2023-В108382 Лист №192801001.jpg",
+   "sheet_id": "40365-2023-В108382-192801001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0115.jpg",
+   "file": "Труба №64284 Плавка №2023-Z33527 Лист №13.jpg",
+   "sheet_id": "64284-2023-Z33527-13",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0116.jpg",
+   "file": "Труба №64315 Плавка №2023-Z33476 Лист №11.jpg",
+   "sheet_id": "64315-2023-Z33476-11",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0117.jpg",
+   "file": "Труба №64297 Плавка №2023-Z33476 Лист №12.jpg",
+   "sheet_id": "64297-2023-Z33476-12",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 7
+  },
+  {
+   "safe_name": "img_0118.jpg",
+   "file": "Труба №40376 Плавка №2023-В208368 Лист №192001001.jpg",
+   "sheet_id": "40376-2023-В208368-192001001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0119.jpg",
+   "file": "Труба №64283 Плавка №2023-Z33527 Лист №5.jpg",
+   "sheet_id": "64283-2023-Z33527-5",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0120.jpg",
+   "file": "Труба №64319 Плавка №2023-V33073 Лист №2.jpg",
+   "sheet_id": "64319-2023-V33073-2",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 5
+  },
+  {
+   "safe_name": "img_0121.jpg",
+   "file": "Труба №64326 Плавка №2023-Z33538 Лист №1.jpg",
+   "sheet_id": "64326-2023-Z33538-1",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0122.jpg",
+   "file": "Труба №64317 Плавка №2023-Z33476 Лист №10.jpg",
+   "sheet_id": "64317-2023-Z33476-10",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0123.jpg",
+   "file": "Труба №64309 Плавка №2023-Z33527 Лист №12.jpg",
+   "sheet_id": "64309-2023-Z33527-12",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 5
+  },
+  {
+   "safe_name": "img_0124.jpg",
+   "file": "Труба №19150 Плавка №2023-В302549 Лист №190401002.jpg",
+   "sheet_id": "19150-2023-В302549-190401002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0125.jpg",
+   "file": "Труба №19154 Плавка №2023-В302553 Лист №192402000.jpg",
+   "sheet_id": "19154-2023-В302553-192402000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0126.jpg",
+   "file": "Труба №64318 Плавка №2023-Z33476 Лист №13.jpg",
+   "sheet_id": "64318-2023-Z33476-13",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 7
+  },
+  {
+   "safe_name": "img_0127.jpg",
+   "file": "Труба №40383 Плавка №2023-В108364 Лист №190801001.jpg",
+   "sheet_id": "40383-2023-В108364-190801001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0128.jpg",
+   "file": "Труба №40395 Плавка №2023-В208578 Лист №191401001.jpg",
+   "sheet_id": "40395-2023-В208578-191401001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0129.jpg",
+   "file": "Труба №40373 Плавка №2023-В108382 Лист №190402001.jpg",
+   "sheet_id": "40373-2023-В108382-190402001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0130.jpg",
+   "file": "Труба №64299 Плавка №2023-Z33476 Лист №17.jpg",
+   "sheet_id": "64299-2023-Z33476-17",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 7
+  },
+  {
+   "safe_name": "img_0131.jpg",
+   "file": "Труба №64327 Плавка №2023-Z33478 Лист №20.jpg",
+   "sheet_id": "64327-2023-Z33478-20",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0132.jpg",
+   "file": "Труба №40387 Плавка №2023-В108355 Лист №190902000.jpg",
+   "sheet_id": "40387-2023-В108355-190902000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0133.jpg",
+   "file": "Труба №64282 Плавка №2023-Z33526 Лист №18.jpg",
+   "sheet_id": "64282-2023-Z33526-18",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 5
+  },
+  {
+   "safe_name": "img_0134.jpg",
+   "file": "Труба №64304 Плавка №2023-Z33476 Лист №6.jpg",
+   "sheet_id": "64304-2023-Z33476-6",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0135.jpg",
+   "file": "Труба №40382 Плавка №2023-В208368 Лист №191101001.jpg",
+   "sheet_id": "40382-2023-В208368-191101001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0136.jpg",
+   "file": "Труба №40367 Плавка №2023-В108382 Лист №192801002.jpg",
+   "sheet_id": "40367-2023-В108382-192801002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0137.jpg",
+   "file": "Труба №40392 Плавка №2023-В108382 Лист №192701001.jpg",
+   "sheet_id": "40392-2023-В108382-192701001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0138.jpg",
+   "file": "Труба №40368 Плавка №2023-В208368 Лист №192402000.jpg",
+   "sheet_id": "40368-2023-В208368-192402000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0139.jpg",
+   "file": "Труба №64287 Плавка №2023-Z33475 Лист №11.jpg",
+   "sheet_id": "64287-2023-Z33475-11",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0140.jpg",
+   "file": "Труба №19161 Плавка №2023-В302583 Лист №191501001.jpg",
+   "sheet_id": "19161-2023-В302583-191501001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0141.jpg",
+   "file": "Труба №64328 Плавка №2023-Z33478 Лист №17.jpg",
+   "sheet_id": "64328-2023-Z33478-17",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 5
+  },
+  {
+   "safe_name": "img_0142.jpg",
+   "file": "Труба №64298 Плавка №2023-Z33476 Лист №14.jpg",
+   "sheet_id": "64298-2023-Z33476-14",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 7
+  },
+  {
+   "safe_name": "img_0143.jpg",
+   "file": "Труба №64322 Плавка №2023-Z33539 Лист №2.jpg",
+   "sheet_id": "64322-2023-Z33539-2",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0144.jpg",
+   "file": "Труба №40371 Плавка №2023-В208368 Лист №191102000.jpg",
+   "sheet_id": "40371-2023-В208368-191102000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0145.jpg",
+   "file": "Труба №19152 Плавка №2023-В203536 Лист №192402000.jpg",
+   "sheet_id": "19152-2023-В203536-192402000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0146.jpg",
+   "file": "Труба №40375 Плавка №2023-В208368 Лист №192101001.jpg",
+   "sheet_id": "40375-2023-В208368-192101001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 0
+  },
+  {
+   "safe_name": "img_0147.jpg",
+   "file": "Труба №19438 Плавка №2023-В303509 Лист №192001002.jpg",
+   "sheet_id": "19438-2023-В303509-192001002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0148.jpg",
+   "file": "Труба №40385 Плавка №2023-В108376 Лист №192301002.jpg",
+   "sheet_id": "40385-2023-В108376-192301002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0149.jpg",
+   "file": "Труба №19159 Плавка №2023-В302549 Лист №192701000.jpg",
+   "sheet_id": "19159-2023-В302549-192701000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0150.jpg",
+   "file": "Труба №40377 Плавка №2023-В208368 Лист №191101002.jpg",
+   "sheet_id": "40377-2023-В208368-191101002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0151.jpg",
+   "file": "Труба №40389 Плавка №2023-В108376 Лист №191302001.jpg",
+   "sheet_id": "40389-2023-В108376-191302001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0152.jpg",
+   "file": "Труба №64324 Плавка №2023-Z33476 Лист №2.jpg",
+   "sheet_id": "64324-2023-Z33476-2",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 3
+  },
+  {
+   "safe_name": "img_0153.jpg",
+   "file": "Труба №40393 Плавка №2023-В108382 Лист №191502000.jpg",
+   "sheet_id": "40393-2023-В108382-191502000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0154.jpg",
+   "file": "Труба №64294 Плавка №2023-Z33475 Лист №9.jpg",
+   "sheet_id": "64294-2023-Z33475-9",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 5
+  },
+  {
+   "safe_name": "img_0155.jpg",
+   "file": "Труба №19155 Плавка №2023-В302549 Лист №192101002.jpg",
+   "sheet_id": "19155-2023-В302549-192101002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0156.jpg",
+   "file": "Труба №40386 Плавка №2023-В108376 Лист №191201001.jpg",
+   "sheet_id": "40386-2023-В108376-191201001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0157.jpg",
+   "file": "Труба №64286 Плавка №2023-Z33527 Лист №15.jpg",
+   "sheet_id": "64286-2023-Z33527-15",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0158.jpg",
+   "file": "Труба №64296 Плавка №2023-Z33475 Лист №18.jpg",
+   "sheet_id": "64296-2023-Z33475-18",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 6
+  },
+  {
+   "safe_name": "img_0159.jpg",
+   "file": "Труба №64321 Плавка №2023-Z33527 Лист №14.jpg",
+   "sheet_id": "64321-2023-Z33527-14",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0160.jpg",
+   "file": "Труба №19151 Плавка №2023-В302553 Лист №190902000.jpg",
+   "sheet_id": "19151-2023-В302553-190902000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0161.jpg",
+   "file": "Труба №40374 Плавка №2023-В208368 Лист №192002000.jpg",
+   "sheet_id": "40374-2023-В208368-192002000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0162.jpg",
+   "file": "Труба №64291 Плавка №2023-Z33475 Лист №7.jpg",
+   "sheet_id": "64291-2023-Z33475-7",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0163.jpg",
+   "file": "Труба №19142 Плавка №2023-В302549 Лист №191502000.jpg",
+   "sheet_id": "19142-2023-В302549-191502000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0164.jpg",
+   "file": "Труба №19136 Плавка №2023-В203524 Лист №191501000.jpg",
+   "sheet_id": "19136-2023-В203524-191501000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0165.jpg",
+   "file": "Труба №19120 Плавка №2023-В303805 Лист №191202002.jpg",
+   "sheet_id": "19120-2023-В303805-191202002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0166.jpg",
+   "file": "Труба №19149 Плавка №2023-В203536 Лист №191503000.jpg",
+   "sheet_id": "19149-2023-В203536-191503000",
+   "split": "val",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0167.jpg",
+   "file": "Труба №19134 Плавка №2023-В203536 Лист №191502000.jpg",
+   "sheet_id": "19134-2023-В203536-191502000",
+   "split": "val",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0168.jpg",
+   "file": "Труба №19116 Плавка №2023-В103810 Лист №191301000.jpg",
+   "sheet_id": "19116-2023-В103810-191301000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0169.jpg",
+   "file": "Труба №19122 Плавка №2023-В303805 Лист №191301000.jpg",
+   "sheet_id": "19122-2023-В303805-191301000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0170.jpg",
+   "file": "Труба №19114 Плавка №2023-В103810 Лист №191102001.jpg",
+   "sheet_id": "19114-2023-В103810-191102001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0171.jpg",
+   "file": "Труба №19112 Плавка №2023-В103810 Лист №192002002.jpg",
+   "sheet_id": "19112-2023-В103810-192002002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0172.jpg",
+   "file": "Труба №19144 Плавка №2023-В302549 Лист №190401001.jpg",
+   "sheet_id": "19144-2023-В302549-190401001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0173.jpg",
+   "file": "Труба №19147 Плавка №2023-В302549 Лист №192502000.jpg",
+   "sheet_id": "19147-2023-В302549-192502000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0174.jpg",
+   "file": "Труба №19141 Плавка №2023-В203536 Лист №191501000.jpg",
+   "sheet_id": "19141-2023-В203536-191501000",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0175.jpg",
+   "file": "Труба №19128 Плавка №2023-В303805 Лист №192901000.jpg",
+   "sheet_id": "19128-2023-В303805-192901000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0176.jpg",
+   "file": "Труба №19138 Плавка №2023-В302549 Лист №191501000.jpg",
+   "sheet_id": "19138-2023-В302549-191501000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0177.jpg",
+   "file": "Труба №19133 Плавка №2023-В203524 Лист №192102001.jpg",
+   "sheet_id": "19133-2023-В203524-192102001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0178.jpg",
+   "file": "Труба №19148 Плавка №2023-В302545 Лист №191502000.jpg",
+   "sheet_id": "19148-2023-В302545-191502000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0179.jpg",
+   "file": "Труба №19131 Плавка №2023-В303805 Лист №191401000.jpg",
+   "sheet_id": "19131-2023-В303805-191401000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0180.jpg",
+   "file": "Труба №19143 Плавка №2023-В302553 Лист №191402000.jpg",
+   "sheet_id": "19143-2023-В302553-191402000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0181.jpg",
+   "file": "Труба №19015 Плавка №2023-В303509 Лист №190401001.jpg",
+   "sheet_id": "19015-2023-В303509-190401001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0182.jpg",
+   "file": "Труба №40301 Плавка №2023-В108429 Лист №191201002.jpg",
+   "sheet_id": "40301-2023-В108429-191201002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0183.jpg",
+   "file": "Труба №40291 Плавка №2023-В208396 Лист №192601002.jpg",
+   "sheet_id": "40291-2023-В208396-192601002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0184.jpg",
+   "file": "Труба №40281 Плавка №2023-В206069 Лист №192003000.jpg",
+   "sheet_id": "40281-2023-В206069-192003000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0185.jpg",
+   "file": "Труба №64188 Плавка №2023-В111431 Лист №191002000.jpg",
+   "sheet_id": "64188-2023-В111431-191002000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0186.jpg",
+   "file": "Труба №64195 Плавка №2023-В111431 Лист №191001002.jpg",
+   "sheet_id": "64195-2023-В111431-191001002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0187.jpg",
+   "file": "Труба №19021 Плавка №2023-В202542 Лист №192101001.jpg",
+   "sheet_id": "19021-2023-В202542-192101001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0188.jpg",
+   "file": "Труба №40283 Плавка №2023-В208396 Лист №191802000.jpg",
+   "sheet_id": "40283-2023-В208396-191802000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0189.jpg",
+   "file": "Труба №64192 Плавка №2023-В111431 Лист №190901001.jpg",
+   "sheet_id": "64192-2023-В111431-190901001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0190.jpg",
+   "file": "Труба №64184 Плавка №2023-В111431 Лист №190801002.jpg",
+   "sheet_id": "64184-2023-В111431-190801002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0191.jpg",
+   "file": "Труба №42804 Плавка №2023-V32002 Лист №3.jpg",
+   "sheet_id": "42804-2023-V32002-3",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 1
+  },
+  {
+   "safe_name": "img_0192.jpg",
+   "file": "Труба №19019 Плавка №2023-В303509 Лист №191202000.jpg",
+   "sheet_id": "19019-2023-В303509-191202000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0193.jpg",
+   "file": "Труба №42812 Плавка №2023-V32002 Лист №8.jpg",
+   "sheet_id": "42812-2023-V32002-8",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0194.jpg",
+   "file": "Труба №40275 Плавка №2023-В108409 Лист №192701002.jpg",
+   "sheet_id": "40275-2023-В108409-192701002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0195.jpg",
+   "file": "Труба №40292 Плавка №2023-В208396 Лист №192601001.jpg",
+   "sheet_id": "40292-2023-В208396-192601001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0196.jpg",
+   "file": "Труба №40287 Плавка №2023-В208396 Лист №193002000.jpg",
+   "sheet_id": "40287-2023-В208396-193002000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0197.jpg",
+   "file": "Труба №64187 Плавка №2023-В111431 Лист №190901002.jpg",
+   "sheet_id": "64187-2023-В111431-190901002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0198.jpg",
+   "file": "Труба №40288 Плавка №2023-В208396 Лист №192401002.jpg",
+   "sheet_id": "40288-2023-В208396-192401002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0199.jpg",
+   "file": "Труба №40272 Плавка №2023-В108429 Лист №191102000.jpg",
+   "sheet_id": "40272-2023-В108429-191102000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0200.jpg",
+   "file": "Труба №42817 Плавка №2023-Z32271 Лист №26.jpg",
+   "sheet_id": "42817-2023-Z32271-26",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0201.jpg",
+   "file": "Труба №42806 Плавка №2023-V32005 Лист №17.jpg",
+   "sheet_id": "42806-2023-V32005-17",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 1
+  },
+  {
+   "safe_name": "img_0202.jpg",
+   "file": "Труба №42811 Плавка №2023-V32002 Лист №5.jpg",
+   "sheet_id": "42811-2023-V32002-5",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0203.jpg",
+   "file": "Труба №42809 Плавка №2023-V32005 Лист №20.jpg",
+   "sheet_id": "42809-2023-V32005-20",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0204.jpg",
+   "file": "Труба №64190 Плавка №2023-В211426 Лист №192801002.jpg",
+   "sheet_id": "64190-2023-В211426-192801002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0205.jpg",
+   "file": "Труба №19008 Плавка №2023-В303501 Лист №192101002.jpg",
+   "sheet_id": "19008-2023-В303501-192101002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0206.jpg",
+   "file": "Труба №40280 Плавка №2023-В206069 Лист №191002000.jpg",
+   "sheet_id": "40280-2023-В206069-191002000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0207.jpg",
+   "file": "Труба №40289 Плавка №2023-В208396 Лист №192401001.jpg",
+   "sheet_id": "40289-2023-В208396-192401001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0208.jpg",
+   "file": "Труба №40295 Плавка №2023-В108376 Лист №192703000.jpg",
+   "sheet_id": "40295-2023-В108376-192703000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0209.jpg",
+   "file": "Труба №42805 Плавка №2023-V32005 Лист №21.jpg",
+   "sheet_id": "42805-2023-V32005-21",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 1
+  },
+  {
+   "safe_name": "img_0210.jpg",
+   "file": "Труба №19013 Плавка №2023-В303501 Лист №192502000.jpg",
+   "sheet_id": "19013-2023-В303501-192502000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0211.jpg",
+   "file": "Труба №42815 Плавка №2023-V32002 Лист №6.jpg",
+   "sheet_id": "42815-2023-V32002-6",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0212.jpg",
+   "file": "Труба №40276 Плавка №2023-В108409 Лист №190501002.jpg",
+   "sheet_id": "40276-2023-В108409-190501002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0213.jpg",
+   "file": "Труба №40273 Плавка №2023-В108429 Лист №191502000.jpg",
+   "sheet_id": "40273-2023-В108429-191502000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0214.jpg",
+   "file": "Труба №42819 Плавка №2023-Z32271 Лист №25.jpg",
+   "sheet_id": "42819-2023-Z32271-25",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0215.jpg",
+   "file": "Труба №40284 Плавка №2023-В208396 Лист №191902000.jpg",
+   "sheet_id": "40284-2023-В208396-191902000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0216.jpg",
+   "file": "Труба №42814 Плавка №2023-V32002 Лист №1.jpg",
+   "sheet_id": "42814-2023-V32002-1",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0217.jpg",
+   "file": "Труба №40271 Плавка №2023-В108429 Лист №192001001.jpg",
+   "sheet_id": "40271-2023-В108429-192001001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0218.jpg",
+   "file": "Труба №40302 Плавка №2023-В108429 Лист №191901002.jpg",
+   "sheet_id": "40302-2023-В108429-191901002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0219.jpg",
+   "file": "Труба №40282 Плавка №2023-В108376 Лист №192001002.jpg",
+   "sheet_id": "40282-2023-В108376-192001002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0220.jpg",
+   "file": "Труба №42813 Плавка №2023-Z32268 Лист №14.jpg",
+   "sheet_id": "42813-2023-Z32268-14",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0221.jpg",
+   "file": "Труба №40278 Плавка №2023-В108415 Лист №192801002.jpg",
+   "sheet_id": "40278-2023-В108415-192801002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0222.jpg",
+   "file": "Труба №64186 Плавка №2023-В111431 Лист №191001001.jpg",
+   "sheet_id": "64186-2023-В111431-191001001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0223.jpg",
+   "file": "Труба №19010 Плавка №2023-В203536 Лист №192101001.jpg",
+   "sheet_id": "19010-2023-В203536-192101001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0224.jpg",
+   "file": "Труба №42818 Плавка №2023-Z32223 Лист №12.jpg",
+   "sheet_id": "42818-2023-Z32223-12",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0225.jpg",
+   "file": "Труба №40299 Плавка №2023-В108429 Лист №192101001.jpg",
+   "sheet_id": "40299-2023-В108429-192101001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0226.jpg",
+   "file": "Труба №64196 Плавка №2023-В211426 Лист №192601001.jpg",
+   "sheet_id": "64196-2023-В211426-192601001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0227.jpg",
+   "file": "Труба №40300 Плавка №2023-В108429 Лист №192101002.jpg",
+   "sheet_id": "40300-2023-В108429-192101002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0228.jpg",
+   "file": "Труба №64198 Плавка №2023-В211426 Лист №192002000.jpg",
+   "sheet_id": "64198-2023-В211426-192002000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0229.jpg",
+   "file": "Труба №40294 Плавка №2023-В108376 Лист №190702002.jpg",
+   "sheet_id": "40294-2023-В108376-190702002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0230.jpg",
+   "file": "Труба №19020 Плавка №2023-В203536 Лист №191602000.jpg",
+   "sheet_id": "19020-2023-В203536-191602000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0231.jpg",
+   "file": "Труба №64193 Плавка №2023-В211426 Лист №192802000.jpg",
+   "sheet_id": "64193-2023-В211426-192802000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0232.jpg",
+   "file": "Труба №40297 Плавка №2023-В108376 Лист №190702001.jpg",
+   "sheet_id": "40297-2023-В108376-190702001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0233.jpg",
+   "file": "Труба №40277 Плавка №2023-В108409 Лист №190502000.jpg",
+   "sheet_id": "40277-2023-В108409-190502000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0234.jpg",
+   "file": "Труба №42808 Плавка №2023-V32002 Лист №4.jpg",
+   "sheet_id": "42808-2023-V32002-4",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 1
+  },
+  {
+   "safe_name": "img_0235.jpg",
+   "file": "Труба №42816 Плавка №2023-Z32223 Лист №16.jpg",
+   "sheet_id": "42816-2023-Z32223-16",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0236.jpg",
+   "file": "Труба №19014 Плавка №2023-В303509 Лист №192102000.jpg",
+   "sheet_id": "19014-2023-В303509-192102000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0237.jpg",
+   "file": "Труба №19009 Плавка №2023-В303501 Лист №192501001.jpg",
+   "sheet_id": "19009-2023-В303501-192501001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0238.jpg",
+   "file": "Труба №40293 Плавка №2023-В208396 Лист №191601002.jpg",
+   "sheet_id": "40293-2023-В208396-191601002",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0239.jpg",
+   "file": "Труба №40296 Плавка №2023-В108376 Лист №192702000.jpg",
+   "sheet_id": "40296-2023-В108376-192702000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0240.jpg",
+   "file": "Труба №64182 Плавка №2023-В111431 Лист №190801001.jpg",
+   "sheet_id": "64182-2023-В111431-190801001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0241.jpg",
+   "file": "Труба №40298 Плавка №2023-В108429 Лист №192102000.jpg",
+   "sheet_id": "40298-2023-В108429-192102000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0242.jpg",
+   "file": "Труба №40285 Плавка №2023-В208396 Лист №192301001.jpg",
+   "sheet_id": "40285-2023-В208396-192301001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0243.jpg",
+   "file": "Труба №19007 Плавка №2023-В303501 Лист №192501002.jpg",
+   "sheet_id": "19007-2023-В303501-192501002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0244.jpg",
+   "file": "Труба №40279 Плавка №2023-В306291 Лист №190502000.jpg",
+   "sheet_id": "40279-2023-В306291-190502000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0245.jpg",
+   "file": "Труба №64197 Плавка №2023-В211426 Лист №192801001.jpg",
+   "sheet_id": "64197-2023-В211426-192801001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0246.jpg",
+   "file": "Труба №64185 Плавка №2023-В111431 Лист №190802000.jpg",
+   "sheet_id": "64185-2023-В111431-190802000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0247.jpg",
+   "file": "Труба №42803 Плавка №2023-V32005 Лист №22.jpg",
+   "sheet_id": "42803-2023-V32005-22",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 1
+  },
+  {
+   "safe_name": "img_0248.jpg",
+   "file": "Труба №19018 Плавка №2023-В203524 Лист №190501002.jpg",
+   "sheet_id": "19018-2023-В203524-190501002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0249.jpg",
+   "file": "Труба №40290 Плавка №2023-В108376 Лист №190102002.jpg",
+   "sheet_id": "40290-2023-В108376-190102002",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0250.jpg",
+   "file": "Труба №19022 Плавка №2023-В203524 Лист №190501001.jpg",
+   "sheet_id": "19022-2023-В203524-190501001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0251.jpg",
+   "file": "Труба №64191 Плавка №2023-В111431 Лист №190902000.jpg",
+   "sheet_id": "64191-2023-В111431-190902000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0252.jpg",
+   "file": "Труба №42810 Плавка №2023-V32002 Лист №2.jpg",
+   "sheet_id": "42810-2023-V32002-2",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0253.jpg",
+   "file": "Труба №18988 Плавка №2023-В303529 Лист №192101002.jpg",
+   "sheet_id": "18988-2023-В303529-192101002",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0254.jpg",
+   "file": "Труба №19005 Плавка №2023-В203536 Лист №192002000.jpg",
+   "sheet_id": "19005-2023-В203536-192002000",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0255.jpg",
+   "file": "Труба №19004 Плавка №2023-В203536 Лист №192001002.jpg",
+   "sheet_id": "19004-2023-В203536-192001002",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0256.jpg",
+   "file": "Труба №18991 Плавка №2023-В303529 Лист №190301002.jpg",
+   "sheet_id": "18991-2023-В303529-190301002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0257.jpg",
+   "file": "Труба №18992 Плавка №2023-В303529 Лист №192102000.jpg",
+   "sheet_id": "18992-2023-В303529-192102000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0258.jpg",
+   "file": "Труба №18998 Плавка №2023-В303529 Лист №191602000.jpg",
+   "sheet_id": "18998-2023-В303529-191602000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0259.jpg",
+   "file": "Труба №18993 Плавка №2023-В303529 Лист №191201001.jpg",
+   "sheet_id": "18993-2023-В303529-191201001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0260.jpg",
+   "file": "Труба №19006 Плавка №2023-В203536 Лист №192001001.jpg",
+   "sheet_id": "19006-2023-В203536-192001001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0261.jpg",
+   "file": "Труба №18994 Плавка №2023-В303529 Лист №191601001.jpg",
+   "sheet_id": "18994-2023-В303529-191601001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0262.jpg",
+   "file": "Труба №18986 Плавка №2023-В303529 Лист №192401002.jpg",
+   "sheet_id": "18986-2023-В303529-192401002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0263.jpg",
+   "file": "Труба №18997 Плавка №2023-В303529 Лист №190102000.jpg",
+   "sheet_id": "18997-2023-В303529-190102000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0264.jpg",
+   "file": "Труба №18996 Плавка №2023-В303529 Лист №190301001.jpg",
+   "sheet_id": "18996-2023-В303529-190301001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0265.jpg",
+   "file": "Труба №18995 Плавка №2023-В303529 Лист №191601002.jpg",
+   "sheet_id": "18995-2023-В303529-191601002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0266.jpg",
+   "file": "Труба №19002 Плавка №2023-В203536 Лист №192101002.jpg",
+   "sheet_id": "19002-2023-В203536-192101002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0267.jpg",
+   "file": "Труба №18999 Плавка №2023-В203536 Лист №190702000.jpg",
+   "sheet_id": "18999-2023-В203536-190702000",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0268.jpg",
+   "file": "Труба №18987 Плавка №2023-В303529 Лист №192101001.jpg",
+   "sheet_id": "18987-2023-В303529-192101001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0269.jpg",
+   "file": "Труба №19000 Плавка №2023-В203536 Лист №191202000.jpg",
+   "sheet_id": "19000-2023-В203536-191202000",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0270.jpg",
+   "file": "Труба №18985 Плавка №2023-В303529 Лист №191201002.jpg",
+   "sheet_id": "18985-2023-В303529-191201002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0271.jpg",
+   "file": "Труба №40363 Плавка №2023-В108382 Лист №191601000.jpg",
+   "sheet_id": "40363-2023-В108382-191601000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0272.jpg",
+   "file": "Труба №40337 Плавка №2023-В108382 Лист №190802000.jpg",
+   "sheet_id": "40337-2023-В108382-190802000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0273.jpg",
+   "file": "Труба №40336 Плавка №2023-В208368 Лист №190601001.jpg",
+   "sheet_id": "40336-2023-В208368-190601001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0274.jpg",
+   "file": "Труба №19100 Плавка №2023-В303529 Лист №190101000.jpg",
+   "sheet_id": "19100-2023-В303529-190101000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0275.jpg",
+   "file": "Труба №40362 Плавка №2023-В208368 Лист №192502000.jpg",
+   "sheet_id": "40362-2023-В208368-192502000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0276.jpg",
+   "file": "Труба №40352 Плавка №2023-В208368 Лист №190502000.jpg",
+   "sheet_id": "40352-2023-В208368-190502000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0277.jpg",
+   "file": "Труба №40339 Плавка №2023-В208368 Лист №191502000.jpg",
+   "sheet_id": "40339-2023-В208368-191502000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0278.jpg",
+   "file": "Труба №64266 Плавка №2023-Z33539 Лист №1.jpg",
+   "sheet_id": "64266-2023-Z33539-1",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0279.jpg",
+   "file": "Труба №19101 Плавка №2023-В103810 Лист №191601000.jpg",
+   "sheet_id": "19101-2023-В103810-191601000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0280.jpg",
+   "file": "Труба №64248 Плавка №2023-V33073 Лист №6.jpg",
+   "sheet_id": "64248-2023-V33073-6",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0281.jpg",
+   "file": "Труба №64255 Плавка №2023-Z33526 Лист №13.jpg",
+   "sheet_id": "64255-2023-Z33526-13",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0282.jpg",
+   "file": "Труба №40357 Плавка №2023-В208368 Лист №190901001.jpg",
+   "sheet_id": "40357-2023-В208368-190901001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0283.jpg",
+   "file": "Труба №64269 Плавка №2023-Z33480 Лист №2.jpg",
+   "sheet_id": "64269-2023-Z33480-2",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0284.jpg",
+   "file": "Труба №19106 Плавка №2023-В103810 Лист №190302001.jpg",
+   "sheet_id": "19106-2023-В103810-190302001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0285.jpg",
+   "file": "Труба №64252 Плавка №2023-Z33526 Лист №16.jpg",
+   "sheet_id": "64252-2023-Z33526-16",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0286.jpg",
+   "file": "Труба №40354 Плавка №2023-В208368 Лист №190501002.jpg",
+   "sheet_id": "40354-2023-В208368-190501002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0287.jpg",
+   "file": "Труба №64243 Плавка №2023-Z33510 Лист №2.jpg",
+   "sheet_id": "64243-2023-Z33510-2",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0288.jpg",
+   "file": "Труба №64247 Плавка №2023-Z33475 Лист №16.jpg",
+   "sheet_id": "64247-2023-Z33475-16",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0289.jpg",
+   "file": "Труба №64245 Плавка №2023-V33090 Лист №2.jpg",
+   "sheet_id": "64245-2023-V33090-2",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0290.jpg",
+   "file": "Труба №19099 Плавка №2023-В303529 Лист №191202000.jpg",
+   "sheet_id": "19099-2023-В303529-191202000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0291.jpg",
+   "file": "Труба №64271 Плавка №2023-Z33480 Лист №3.jpg",
+   "sheet_id": "64271-2023-Z33480-3",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0292.jpg",
+   "file": "Труба №64276 Плавка №2023-Z33480 Лист №12.jpg",
+   "sheet_id": "64276-2023-Z33480-12",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0293.jpg",
+   "file": "Труба №40358 Плавка №2023-В208368 Лист №192801002.jpg",
+   "sheet_id": "40358-2023-В208368-192801002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0294.jpg",
+   "file": "Труба №64231 Плавка №2023-Z33494 Лист №15.jpg",
+   "sheet_id": "64231-2023-Z33494-15",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0295.jpg",
+   "file": "Труба №40349 Плавка №2023-В208368 Лист №191301000.jpg",
+   "sheet_id": "40349-2023-В208368-191301000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0296.jpg",
+   "file": "Труба №40355 Плавка №2023-В108382 Лист №190602001.jpg",
+   "sheet_id": "40355-2023-В108382-190602001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0297.jpg",
+   "file": "Труба №40343 Плавка №2023-В108382 Лист №190602002.jpg",
+   "sheet_id": "40343-2023-В108382-190602002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0298.jpg",
+   "file": "Труба №40338 Плавка №2023-В208368 Лист №190303000.jpg",
+   "sheet_id": "40338-2023-В208368-190303000",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0299.jpg",
+   "file": "Труба №19103 Плавка №2023-В103810 Лист №191602002.jpg",
+   "sheet_id": "19103-2023-В103810-191602002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0300.jpg",
+   "file": "Труба №40348 Плавка №2023-В208368 Лист №190401001.jpg",
+   "sheet_id": "40348-2023-В208368-190401001",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0301.jpg",
+   "file": "Труба №19104 Плавка №2023-В103810 Лист №191602001.jpg",
+   "sheet_id": "19104-2023-В103810-191602001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0302.jpg",
+   "file": "Труба №64256 Плавка №2023-Z33526 Лист №15.jpg",
+   "sheet_id": "64256-2023-Z33526-15",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0303.jpg",
+   "file": "Труба №64267 Плавка №2023-Z33476 Лист №7.jpg",
+   "sheet_id": "64267-2023-Z33476-7",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0304.jpg",
+   "file": "Труба №40344 Плавка №2023-В208368 Лист №191302000.jpg",
+   "sheet_id": "40344-2023-В208368-191302000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0305.jpg",
+   "file": "Труба №40364 Плавка №2023-В208368 Лист №192401001.jpg",
+   "sheet_id": "40364-2023-В208368-192401001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0306.jpg",
+   "file": "Труба №64259 Плавка №2023-Z33526 Лист №14.jpg",
+   "sheet_id": "64259-2023-Z33526-14",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0307.jpg",
+   "file": "Труба №40341 Плавка №2023-В208368 Лист №190402000.jpg",
+   "sheet_id": "40341-2023-В208368-190402000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0308.jpg",
+   "file": "Труба №64239 Плавка №2023-V33094 Лист №2.jpg",
+   "sheet_id": "64239-2023-V33094-2",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0309.jpg",
+   "file": "Труба №64278 Плавка №2023-Z33480 Лист №15.jpg",
+   "sheet_id": "64278-2023-Z33480-15",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0310.jpg",
+   "file": "Труба №40353 Плавка №2023-В208368 Лист №190501001.jpg",
+   "sheet_id": "40353-2023-В208368-190501001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0311.jpg",
+   "file": "Труба №19093 Плавка №2023-В302583 Лист №192401002.jpg",
+   "sheet_id": "19093-2023-В302583-192401002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0312.jpg",
+   "file": "Труба №64238 Плавка №2023-V33094 Лист №1.jpg",
+   "sheet_id": "64238-2023-V33094-1",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0313.jpg",
+   "file": "Труба №64270 Плавка №2023-Z33480 Лист №16.jpg",
+   "sheet_id": "64270-2023-Z33480-16",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0314.jpg",
+   "file": "Труба №19088 Плавка №2023-В203536 Лист №192302000.jpg",
+   "sheet_id": "19088-2023-В203536-192302000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0315.jpg",
+   "file": "Труба №19091 Плавка №2023-В303805 Лист №192902001.jpg",
+   "sheet_id": "19091-2023-В303805-192902001",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0316.jpg",
+   "file": "Труба №64273 Плавка №2023-Z33480 Лист №5.jpg",
+   "sheet_id": "64273-2023-Z33480-5",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0317.jpg",
+   "file": "Труба №40360 Плавка №2023-В208368 Лист №192801001.jpg",
+   "sheet_id": "40360-2023-В208368-192801001",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0318.jpg",
+   "file": "Труба №64262 Плавка №2023-Z33507 Лист №2.jpg",
+   "sheet_id": "64262-2023-Z33507-2",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0319.jpg",
+   "file": "Труба №40356 Плавка №2023-В108382 Лист №192802000.jpg",
+   "sheet_id": "40356-2023-В108382-192802000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0320.jpg",
+   "file": "Труба №40340 Плавка №2023-В208368 Лист №191503000.jpg",
+   "sheet_id": "40340-2023-В208368-191503000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0321.jpg",
+   "file": "Труба №64242 Плавка №2023-V33090 Лист №19.jpg",
+   "sheet_id": "64242-2023-V33090-19",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0322.jpg",
+   "file": "Труба №64264 Плавка №2023-Z33507 Лист №1.jpg",
+   "sheet_id": "64264-2023-Z33507-1",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0323.jpg",
+   "file": "Труба №40347 Плавка №2023-В108382 Лист №192402000.jpg",
+   "sheet_id": "40347-2023-В108382-192402000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0324.jpg",
+   "file": "Труба №40346 Плавка №2023-В208368 Лист №190401002.jpg",
+   "sheet_id": "40346-2023-В208368-190401002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0325.jpg",
+   "file": "Труба №19108 Плавка №2023-В103810 Лист №192102002.jpg",
+   "sheet_id": "19108-2023-В103810-192102002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0326.jpg",
+   "file": "Труба №19098 Плавка №2023-В303529 Лист №190801001.jpg",
+   "sheet_id": "19098-2023-В303529-190801001",
+   "split": "test",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0327.jpg",
+   "file": "Труба №64265 Плавка №2023-Z33529 Лист №1.jpg",
+   "sheet_id": "64265-2023-Z33529-1",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0328.jpg",
+   "file": "Труба №40351 Плавка №2023-В208368 Лист №190902000.jpg",
+   "sheet_id": "40351-2023-В208368-190902000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0329.jpg",
+   "file": "Труба №40359 Плавка №2023-В208368 Лист №192802000.jpg",
+   "sheet_id": "40359-2023-В208368-192802000",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0330.jpg",
+   "file": "Труба №19109 Плавка №2023-В103810 Лист №192601000.jpg",
+   "sheet_id": "19109-2023-В103810-192601000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0331.jpg",
+   "file": "Труба №64279 Плавка №2023-Z33526 Лист №20.jpg",
+   "sheet_id": "64279-2023-Z33526-20",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0332.jpg",
+   "file": "Труба №40361 Плавка №2023-В208368 Лист №192101002.jpg",
+   "sheet_id": "40361-2023-В208368-192101002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0333.jpg",
+   "file": "Труба №64229 Плавка №2023-Z33494 Лист №12.jpg",
+   "sheet_id": "64229-2023-Z33494-12",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0334.jpg",
+   "file": "Труба №64268 Плавка №2023-Z33476 Лист №1.jpg",
+   "sheet_id": "64268-2023-Z33476-1",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0335.jpg",
+   "file": "Труба №40335 Плавка №2023-В208368 Лист №190601002.jpg",
+   "sheet_id": "40335-2023-В208368-190601002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0336.jpg",
+   "file": "Труба №64281 Плавка №2023-Z33527 Лист №9.jpg",
+   "sheet_id": "64281-2023-Z33527-9",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0337.jpg",
+   "file": "Труба №64272 Плавка №2023-Z33480 Лист №17.jpg",
+   "sheet_id": "64272-2023-Z33480-17",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0338.jpg",
+   "file": "Труба №40342 Плавка №2023-В208368 Лист №191303000.jpg",
+   "sheet_id": "40342-2023-В208368-191303000",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0339.jpg",
+   "file": "Труба №40345 Плавка №2023-В108382 Лист №192401001.jpg",
+   "sheet_id": "40345-2023-В108382-192401001",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0340.jpg",
+   "file": "Труба №40350 Плавка №2023-В208368 Лист №190901002.jpg",
+   "sheet_id": "40350-2023-В208368-190901002",
+   "split": "train",
+   "orig_split": "train",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0341.jpg",
+   "file": "Труба №64275 Плавка №2023-Z33480 Лист №14.jpg",
+   "sheet_id": "64275-2023-Z33480-14",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0342.jpg",
+   "file": "Труба №64241 Плавка №2023-Z33512 Лист №2.jpg",
+   "sheet_id": "64241-2023-Z33512-2",
+   "split": "val",
+   "orig_split": "train",
+   "n_boxes": 2
+  },
+  {
+   "safe_name": "img_0343.jpg",
+   "file": "Труба №19074 Плавка №2023-В203518 Лист №192701002.jpg",
+   "sheet_id": "19074-2023-В203518-192701002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0344.jpg",
+   "file": "Труба №19068 Плавка №2023-В203518 Лист №192602002.jpg",
+   "sheet_id": "19068-2023-В203518-192602002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0345.jpg",
+   "file": "Труба №19065 Плавка №2023-В203518 Лист №190402001.jpg",
+   "sheet_id": "19065-2023-В203518-190402001",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0346.jpg",
+   "file": "Труба №19083 Плавка №2023-В203536 Лист №190501002.jpg",
+   "sheet_id": "19083-2023-В203536-190501002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0347.jpg",
+   "file": "Труба №19073 Плавка №2023-В203518 Лист №192702000.jpg",
+   "sheet_id": "19073-2023-В203518-192702000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0348.jpg",
+   "file": "Труба №19062 Плавка №2023-В203518 Лист №190602002.jpg",
+   "sheet_id": "19062-2023-В203518-190602002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0349.jpg",
+   "file": "Труба №19060 Плавка №2023-В203518 Лист №191502002.jpg",
+   "sheet_id": "19060-2023-В203518-191502002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0350.jpg",
+   "file": "Труба №19076 Плавка №2023-В203518 Лист №191301001.jpg",
+   "sheet_id": "19076-2023-В203518-191301001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0351.jpg",
+   "file": "Труба №19070 Плавка №2023-В203518 Лист №192402001.jpg",
+   "sheet_id": "19070-2023-В203518-192402001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0352.jpg",
+   "file": "Труба №19072 Плавка №2023-В203518 Лист №191702002.jpg",
+   "sheet_id": "19072-2023-В203518-191702002",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0353.jpg",
+   "file": "Труба №19078 Плавка №2023-В203518 Лист №191702001.jpg",
+   "sheet_id": "19078-2023-В203518-191702001",
+   "split": "val",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0354.jpg",
+   "file": "Труба №19085 Плавка №2023-В203536 Лист №192201001.jpg",
+   "sheet_id": "19085-2023-В203536-192201001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0355.jpg",
+   "file": "Труба №19069 Плавка №2023-В203518 Лист №192601000.jpg",
+   "sheet_id": "19069-2023-В203518-192601000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0356.jpg",
+   "file": "Труба №19071 Плавка №2023-В203518 Лист №192701001.jpg",
+   "sheet_id": "19071-2023-В203518-192701001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0357.jpg",
+   "file": "Труба №19084 Плавка №2023-В203536 Лист №192301001.jpg",
+   "sheet_id": "19084-2023-В203536-192301001",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0358.jpg",
+   "file": "Труба №19075 Плавка №2023-В203518 Лист №192801000.jpg",
+   "sheet_id": "19075-2023-В203518-192801000",
+   "split": "test",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0359.jpg",
+   "file": "Труба №19061 Плавка №2023-В203518 Лист №190401000.jpg",
+   "sheet_id": "19061-2023-В203518-190401000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  },
+  {
+   "safe_name": "img_0360.jpg",
+   "file": "Труба №19080 Плавка №2023-В203518 Лист №190502000.jpg",
+   "sheet_id": "19080-2023-В203518-190502000",
+   "split": "train",
+   "orig_split": "val",
+   "n_boxes": 4
+  }
+ ]
+}
